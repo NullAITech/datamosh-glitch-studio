@@ -22,7 +22,7 @@ Zero-egress datamosh synthesizer, pixel sorter, JPEG byte-bender, 8-bitplane sli
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/datamosh-glitch-studio.git
+git clone https://github.com/NullAITech/datamosh-glitch-studio.git
 cd datamosh-glitch-studio
 python3 server.py --port 8081
 # Verify health:
@@ -130,7 +130,7 @@ Datamosh Glitch Studio is 100% free and open-access software with zero paywalls.
 
 - [Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - Solana Tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
-- Zoth Studio route: [https://zoth.nullai.tech/tools/datamosh-glitch-studio](https://zoth.nullai.tech/tools/datamosh-glitch-studio)
+- Zoth Studio route: [https://zoth.tech/tools/datamosh-glitch-studio](https://zoth.tech/tools/datamosh-glitch-studio)
 
 ## License
 
